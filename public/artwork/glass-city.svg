@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" fill="none">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101a39"/><stop offset=".55" stop-color="#583b69"/><stop offset="1" stop-color="#e28e83"/></linearGradient><linearGradient id="tower" x1="0" x2="1" y2="1"><stop stop-color="#a4d7e2" stop-opacity=".85"/><stop offset="1" stop-color="#554c80" stop-opacity=".6"/></linearGradient></defs>
+  <path fill="url(#sky)" d="M0 0h600v900H0z"/><circle cx="310" cy="298" r="128" fill="#e9b0a2" fill-opacity=".65"/><path fill="#20233f" d="M0 576h74V390h95v186h32V280h105v296h47V347h94v229h53V426h100v474H0z"/><path fill="url(#tower)" d="M136 289h78v611h-78zM266 184h88v716h-88zM425 262h62v638h-62z"/><path stroke="#d9e4e6" stroke-opacity=".6" d="M158 330h33m-33 55h33m-33 55h33m91-190h39m-39 58h39m-39 58h39m-39 58h39m-39 58h39m145-249h20m-20 54h20m-20 54h20m-20 54h20"/><path fill="#111427" d="M0 728h600v172H0z"/>
+</svg>

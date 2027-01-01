@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" fill="none">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101b44"/><stop offset=".48" stop-color="#6c4c83"/><stop offset="1" stop-color="#f0a57e"/></linearGradient><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#325b7e"/><stop offset="1" stop-color="#071726"/></linearGradient><radialGradient id="glow"><stop stop-color="#ffe6c2" stop-opacity=".9"/><stop offset="1" stop-color="#ffc99c" stop-opacity="0"/></radialGradient></defs>
+  <path fill="url(#sky)" d="M0 0h600v900H0z"/><circle cx="395" cy="290" r="142" fill="url(#glow)"/><circle cx="395" cy="290" r="53" fill="#ffdfbd"/>
+  <path fill="#253853" d="m0 482 92-79 76 39 93-104 74 75 77-54 188 134v407H0z"/><path fill="#152c42" d="m0 550 100-61 90 40 74-59 105 55 85-64 146 66v373H0z"/>
+  <path fill="url(#sea)" d="M0 560h600v340H0z"/><path stroke="#f4ba9f" stroke-opacity=".55" stroke-width="3" d="M320 583h147M354 604h105M378 631h84M398 663h65M416 702h58M428 744h62M441 791h58"/><path fill="#091622" d="M0 789c101-37 160-18 248 11s213 35 352-22v122H0z"/>
+</svg>

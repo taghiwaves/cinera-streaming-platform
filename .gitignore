@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.vercel/
+out/
+*.tsbuildinfo
+AGENTS.md
+.env*
+!.env.example
